@@ -1,0 +1,112 @@
+/* Body Background */
+/* Body Background */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2; /* plain background color */
+}
+
+.restaurant-name-box {
+    background-color: #ffffff; /* or any color you like */
+    padding: 40px 60px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    margin: 40px auto;
+    max-width: 800px;
+}
+
+
+/* Restaurant Name */
+.restaurant-name {
+    font-family: 'Cinzel Decorative', cursive;
+    font-size: 3rem;
+    letter-spacing: 3px;
+}
+
+.restaurant-name .indo {
+    color: #800080;  /* Purple */
+    font-style: italic;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+.restaurant-name .korean {
+    color: #1e90ff;  /* Blue */
+    font-style: italic;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+.restaurant-name .fusion {
+    color: #FFD700;  /* Gold */
+    font-style: italic;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+/* Subtext */
+.subtext {
+    color: white;
+    font-size: 1.5rem;
+    margin-top: 5px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+/* Menu Section */
+.menu {
+    text-align: center;
+    padding: 20px;
+}
+
+.menu h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.dishes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.dish {
+    background: rgba(255,255,255,0.9);
+    padding: 10px;
+    border-radius: 10px;
+    width: 180px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.dish img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Order Form */
+.order {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.order input, .order select, .order button {
+    padding: 10px;
+    margin: 5px;
+    font-size: 1rem;
+    border-radius: 5px;
+}
+
+.order button {
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.order button:hover {
+    background-color: #104e8b;
+}

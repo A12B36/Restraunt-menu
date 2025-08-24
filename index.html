@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indo Korean Fusion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header with Split Background -->
+    <header>
+        <div class="restaurant-name-box">
+            <h1 class="restaurant-name">
+                <span class="indo">Indo</span>
+                <span class="korean">Korean</span>
+                <span class="fusion">Fusion</span>
+            </h1>
+            <p class="subtext">Restaurant</p>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <section class="menu">
+        <h2>Our Menu</h2>
+        <div class="dishes">
+            <div class="dish">
+                <img src="images/paneer.jpg" alt="Paneer Tikka">
+                <h3>Paneer Tikka</h3>
+                <p>₹250</p>
+            </div>
+            <div class="dish">
+                <img src="images/biryani.jpg" alt="veg Biryani">
+                <h3>veg Biryani</h3>
+                <p>₹300</p>
+            </div>
+            <div class="dish">
+                <img src="images/kimchi.jpg" alt="Kimchi">
+                <h3>Kimchi</h3>
+                <p>₹200</p>
+            </div>
+            <div class="dish">
+                <img src="images/butterbibimbap.jpg" alt="Butter Bibimbap">
+                <h3>Butter Bibimbap</h3>
+                <p>₹350</p>
+            </div>
+            <div class="dish">
+                <img src="images/bulgogi.jpg" alt="Bulgogi">
+                <h3>Bulgogi</h3>
+                <p>₹400</p>
+            </div>
+            <div class="dish">
+                <img src="images/gulabjamun.jpg" alt="Gulab Jamun">
+                <h3>Gulab Jamun</h3>
+                <p>₹100</p>
+            </div>
+            <div class="dish">
+                <img src="images/hotteok.jpg" alt="Hotteok">
+                <h3>Hotteok</h3>
+                <p>₹150</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form -->
+    <section class="order">
+        <h2>Place Your Order</h2>
+        <form id="orderForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+            <select id="dish" required>
+                <option value="">Select a Dish</option>
+                <option value="Paneer Tikka">Paneer Tikka - ₹250</option>
+                <option value="veg Biryani">veg Biryani - ₹300</option>
+                <option value="Kimchi">Kimchi - ₹200</option>
+                <option value="Butter Bibimbap">Butter Bibimbap - ₹350</option>
+                <option value="Bulgogi">Bulgogi - ₹400</option>
+                <option value="Gulab Jamun">Gulab Jamun - ₹100</option>
+                <option value="Hotteok">Hotteok - ₹150</option>
+            </select>
+            <button type="submit">Place Order</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
